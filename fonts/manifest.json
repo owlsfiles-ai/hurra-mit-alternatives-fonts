@@ -1,0 +1,590 @@
+[
+ {
+  "file": "HurraMIT-FajrDar-Bold.ttf",
+  "family": "HurraMIT Fajr Dar",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "aab89a9ed33df73402afcf611c5d02978ae71a7fd6dd34f47fa14d8384f4295f"
+ },
+ {
+  "file": "HurraMIT-FajrDar-ExtraBold.ttf",
+  "family": "HurraMIT Fajr Dar",
+  "style": "ExtraBold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "04b1d4f51c84f2dbe30b861c4a533617877cc9bd779f99fae6e0147770fdce25"
+ },
+ {
+  "file": "HurraMIT-FajrDar-Light.ttf",
+  "family": "HurraMIT Fajr Dar",
+  "style": "Light",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "f712b4622133ff3edde994c3335506e7fd1f52329eb495c5bb3af4a29c936d25"
+ },
+ {
+  "file": "HurraMIT-FajrDar-Medium.ttf",
+  "family": "HurraMIT Fajr Dar",
+  "style": "Medium",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "10dbae6fba2a4959641685560617ea047242994bd80ca73b9eb78f2fcd8874e1"
+ },
+ {
+  "file": "HurraMIT-FajrDar-Regular.ttf",
+  "family": "HurraMIT Fajr Dar",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "9b75fd8cc2d079c992791a7b99ffa7b28a871e5b25f008fbfd4156aef9f4e4d4"
+ },
+ {
+  "file": "HurraMIT-FajrDecor-Filled.ttf",
+  "family": "HurraMIT Fajr Decor",
+  "style": "Filled",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "66021547ff5b7ee24068c89dff83920eccf79fd303abda594d4d2d3656bde297"
+ },
+ {
+  "file": "HurraMIT-FajrDecor-Hollow.ttf",
+  "family": "HurraMIT Fajr Decor",
+  "style": "Hollow",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "2b62b1b21a9dee99c3f51f1dc18fe4a037a57a28b2e853682d9adb6f722e4988"
+ },
+ {
+  "file": "HurraMIT-FajrDecor-Regular.ttf",
+  "family": "HurraMIT Fajr Decor",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "aaf36ba673d1beddee2e56aeaca0a854825e62bd7bc348c594fbf95981439d27"
+ },
+ {
+  "file": "HurraMIT-FajrJalil-Dotted.ttf",
+  "family": "HurraMIT Fajr Jalil",
+  "style": "Dotted",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "4df5abfdeadc15b559ea80fd7da7e0e86dc9e656ce7a7a51c5cce931be2aa00f"
+ },
+ {
+  "file": "HurraMIT-FajrJalil-Regular.ttf",
+  "family": "HurraMIT Fajr Jalil",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "06f10537b4f325e0035bf2c1433a610a38ddfebc69df5b1a939fa0e684caf3fe"
+ },
+ {
+  "file": "HurraMIT-FajrKufi-Extended.ttf",
+  "family": "HurraMIT Fajr Kufi",
+  "style": "Extended",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "43c58575c76bd49fa1ddc7166cc52bdab2f8a31a038611efa130c483d0b28497"
+ },
+ {
+  "file": "HurraMIT-FajrKufi-Regular.ttf",
+  "family": "HurraMIT Fajr Kufi",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "b59824e833963a1aa97888009eb63aac6c65abf7f420f089ba5079d59ef96d12"
+ },
+ {
+  "file": "HurraMIT-FajrNaskh-Bold.ttf",
+  "family": "HurraMIT Fajr Naskh",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "f4034416f8d3e5313b72b1afb412e0f63d729bb0368a74e06b0bdc550dc39dbd"
+ },
+ {
+  "file": "HurraMIT-FajrNaskh-Dotted.ttf",
+  "family": "HurraMIT Fajr Naskh",
+  "style": "Dotted",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "0fb15769f302de573995512962a472e902f60578212c385641831ade0f1079dc"
+ },
+ {
+  "file": "HurraMIT-FajrNaskh-Outline.ttf",
+  "family": "HurraMIT Fajr Naskh",
+  "style": "Outline",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "2d9496c1a5ba7f43e165f393fbabec5f6fd49896841e8941978917549674791e"
+ },
+ {
+  "file": "HurraMIT-FajrNaskh-Regular.ttf",
+  "family": "HurraMIT Fajr Naskh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "5c1f8108ffd871f349804b21ea1d20d95e41afb62145ed1ce7785507264b333d"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaAbuAlHarith-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaAbuAlHarith",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "bc1d4818a14ccf2de52d603ac1a4b99871a1c21d103b4afd77eb18a53c182cd0"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaAlBazzi-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaAlBazzi",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "39f1ec31a82dd76f8a7e4a7eee84e2fbccd34a3552493392457045a269cec3a9"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaAlDuriAbuAmr-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaAlDuriAbuAmr",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "247a7e702edc9e11b83af71e2c4508ea7095f897aa777749c6f3a278bd603eec"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaAlDuriAlKisai-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaAlDuriAlKisai",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "b111c215990debfd516043f75bb3d5a4ac6552671816ca59de1331829c13d3f0"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaAlSusi-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaAlSusi",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "dd98a237af363c891090b90f0c930e600a475e00fd0fe42e6bb99a567a0a088e"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaHafs-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaHafs",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "00df7451b525f74b084b4cd5d6362fd772c37eab8305fb2b676126f74655e4b0"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaHisham-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaHisham",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "41fe14b5326108fd9874868aaf3c9f54fcf4bbf7104c8e741efa2434a75cefcb"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaIbnDhakwan-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaIbnDhakwan",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "9de6065f260bda6711454141d9cc3d45891de57bda13d605f899e5a276443959"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaIbnJammaz-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaIbnJammaz",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "146c6f1484770cc7a2ce4564da6df2220871aa1eaac5210fded05bd88105d7af"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaIbnWardan-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaIbnWardan",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "36f1d69e8db6c895bfec71e863b20ed0531375669f152ef02e20a156b4aa43ca"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaIdris-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaIdris",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "dc81b8407e79f8759254f39a519e73377d317e49b3d69f0626a2c3fafa646a5a"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaIshaq-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaIshaq",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "231ccda4187f068725bfbacd729ce10add1833563640e4eaa24f91a0ee43b0f4"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaKhalaf-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaKhalaf",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "6523483664b60df094c818c592db55e32c6e14aec6a5195a4708f6dcb3a10a78"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaKhallad-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaKhallad",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "a7ea2c7da9a625fe4cea5458c21473edca54b2c3c916716fbb315d142a588e85"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaQalun-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaQalun",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "655e72125dd0bb5c0353f7205d47a598855918f05008739e2d66ea36b2b94c7f"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaQunbul-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaQunbul",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "b5ad591d45118a40fc1610bc38162e34db2067af6a77d23ef23a96eeaa54571d"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaRawh-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaRawh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "71870d1faedb346f19a9e541216a220dce7063bc3a501e18b99f7f8d3e175357"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaRuways-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaRuways",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "6fea89bae4e630014f1cccd7a84f40e5931d26a436a11264d9c3d8be3c17489c"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaShuba-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaShuba",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "9d9d96da08cab200565ed9426c9143b0e07651762188c1cb51f12cd33c4db47b"
+ },
+ {
+  "file": "HurraMIT-FajrRiwayaWarsh-Regular.ttf",
+  "family": "HurraMIT Fajr RiwayaWarsh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "0253ff8d3a1d4144c7179be53d114a2f4787ed2d1d5bd9b165eaa125834bcea7"
+ },
+ {
+  "file": "HurraMIT-FajrScreen-Bold.ttf",
+  "family": "HurraMIT Fajr Screen",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "544236719d3e2a85ed104775c7cb839eca1ed529d11161312b0d7001ca4e6274"
+ },
+ {
+  "file": "HurraMIT-FajrScreen-Medium.ttf",
+  "family": "HurraMIT Fajr Screen",
+  "style": "Medium",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "b9fcd7924049128d60c7660ee50c2740d08b7f26e4d4b98e22aaa9ac15546663"
+ },
+ {
+  "file": "HurraMIT-FajrScreen-Regular.ttf",
+  "family": "HurraMIT Fajr Screen",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "d25102e4318941d692b3ea48328d21cba6a6adafbdc7b0c8f03d0d1ac9d4eb9c"
+ },
+ {
+  "file": "HurraMIT-FajrScreen-SemiBold.ttf",
+  "family": "HurraMIT Fajr Screen",
+  "style": "SemiBold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "9fbb204754876acf8ae0bfef00d32e40e3d45c9fce4a49a32f6227bc5323ed86"
+ },
+ {
+  "file": "HurraMIT-FajrSindh-Bold.ttf",
+  "family": "HurraMIT Fajr Sindh",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "f34488564ea2d107504817023f7fa06b7e04a020d3fbd4139e1cc920c842bc8f"
+ },
+ {
+  "file": "HurraMIT-FajrSindh-Regular.ttf",
+  "family": "HurraMIT Fajr Sindh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "c6874bff7b45d28c02ae58b44360db49f7a721e447631dce85631fff1d5ce172"
+ },
+ {
+  "file": "HurraMIT-ManarDar-Bold.ttf",
+  "family": "HurraMIT Manar Dar",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "1e7be311a077f4d0c33133af8f55281fbf1cfba82d67fccc794faa8e28be21c2"
+ },
+ {
+  "file": "HurraMIT-ManarDar-ExtraBold.ttf",
+  "family": "HurraMIT Manar Dar",
+  "style": "ExtraBold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "fa65d595e9c4b5f75736cc4922522959a2fd36e2fd15eb82cfd582810b082052"
+ },
+ {
+  "file": "HurraMIT-ManarDar-Light.ttf",
+  "family": "HurraMIT Manar Dar",
+  "style": "Light",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "d0f47ede111a31fdbec8bab0f90d25b58f887817f71d69b2fc8fa01048e5e7c6"
+ },
+ {
+  "file": "HurraMIT-ManarDar-Medium.ttf",
+  "family": "HurraMIT Manar Dar",
+  "style": "Medium",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "efc7d7cdbbd5f0508a4ca6b1ea77c6dd583151fc2ecacf70a5e4f2096892ae20"
+ },
+ {
+  "file": "HurraMIT-ManarDar-Regular.ttf",
+  "family": "HurraMIT Manar Dar",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "1d178fac0721232a4ce31a012f9ed2dfa9fda79beef4d29a41bcbe53239e9665"
+ },
+ {
+  "file": "HurraMIT-ManarDecor-Filled.ttf",
+  "family": "HurraMIT Manar Decor",
+  "style": "Filled",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "dfa31af738f74bdef56daf55e3c7275dd3b467b3a85a417de859f358a7e4580c"
+ },
+ {
+  "file": "HurraMIT-ManarDecor-Hollow.ttf",
+  "family": "HurraMIT Manar Decor",
+  "style": "Hollow",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "6176daefc1c34d82c27eae689acc251b1434e00a32967fbd884444e93e43eff1"
+ },
+ {
+  "file": "HurraMIT-ManarDecor-Regular.ttf",
+  "family": "HurraMIT Manar Decor",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "a378ba0616c86940c3cd7923a6a6d368c0748729ce08966137492eaaba61793f"
+ },
+ {
+  "file": "HurraMIT-ManarJalil-Dotted.ttf",
+  "family": "HurraMIT Manar Jalil",
+  "style": "Dotted",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "2a1cf6432d5aa194fef87255510eb9c67e48394bfadca2be747629021bba31ec"
+ },
+ {
+  "file": "HurraMIT-ManarJalil-Regular.ttf",
+  "family": "HurraMIT Manar Jalil",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "a55fbbafa17f03c5bb3ac99f3182c020aba378869fbc60392db9b421a417ce9c"
+ },
+ {
+  "file": "HurraMIT-ManarKufi-Extended.ttf",
+  "family": "HurraMIT Manar Kufi",
+  "style": "Extended",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "d87f3d07e83c2b73a84dd50d1e9e4f637b48c7cf13ea99b2f2bab8414ba580af"
+ },
+ {
+  "file": "HurraMIT-ManarKufi-Regular.ttf",
+  "family": "HurraMIT Manar Kufi",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "3865d3bee9f98ff276c734d4f57431cc56a4541b3425787fecf381928ef83d63"
+ },
+ {
+  "file": "HurraMIT-ManarNaskh-Bold.ttf",
+  "family": "HurraMIT Manar Naskh",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "2879f0ede9045c175ec185554ccb8c90873a7e0c05c79be58cab7ffa6627d39c"
+ },
+ {
+  "file": "HurraMIT-ManarNaskh-Dotted.ttf",
+  "family": "HurraMIT Manar Naskh",
+  "style": "Dotted",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "bf37efc309de2c995b78b2656808e66d0490bfee4ce2e1232fe6b14430f9cf7b"
+ },
+ {
+  "file": "HurraMIT-ManarNaskh-Outline.ttf",
+  "family": "HurraMIT Manar Naskh",
+  "style": "Outline",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "7dca93ebe8503249f081df0458362413539dfc6b0368590f364f864945b974aa"
+ },
+ {
+  "file": "HurraMIT-ManarNaskh-Regular.ttf",
+  "family": "HurraMIT Manar Naskh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "a7f6142a6d94f9772abd30018322ee2f4f20717b9339af9bc0c54798323edded"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaAbuAlHarith-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaAbuAlHarith",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "0b2b755f647acad705fd54ba2c52f3e965419f10699c9a90296c459bfd6f1440"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaAlBazzi-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaAlBazzi",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "2d4cbc90b1e7d4102ada5d5c5c050e193f04edbc2a1e455502475d82ca03303d"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaAlDuriAbuAmr-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaAlDuriAbuAmr",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "2be0ff5d65c49fc181a35c19c38c2a82a667808630f35943a0f4411132f2a3ac"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaAlDuriAlKisai-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaAlDuriAlKisai",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "fd7124c762448d8cee90afb956b8f5752dcc12d5cf0d599b2344481d355003bb"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaAlSusi-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaAlSusi",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "1298a1e4a7b21d1629fefb64928346db218676cef2f67d9720d96ca66c1a9bda"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaHafs-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaHafs",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "5bdebd3ab047090a9774c7a046425d07b58007b3a390599b5c9674337ca3f2a3"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaHisham-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaHisham",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "03fca7d373a796e590eedc4663b32c2079a4ef6385d3cd6b7d8173aac8d7f01d"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaIbnDhakwan-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaIbnDhakwan",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "b8b3ca5b19d80dd5ca21e2630bd0a3694e665ba9e9ff1bfbf071786835804286"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaIbnJammaz-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaIbnJammaz",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "cf56ff95ab284b61d94be37e1d8071f01b40dc6ea019bf59bc11762485d70a23"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaIbnWardan-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaIbnWardan",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "6c6bac33a973c77d3c337ccf2429c47509ffef87b6279e518b3497ed50006ba6"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaIdris-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaIdris",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "d2a308a498fa91b9b106768c6a0a1f6968d4f3c2ac855111b90228c7a39faa61"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaIshaq-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaIshaq",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "53dc61dbc1a3fb9d8b40c7187a4fc5acfff68cef7da4794158af9fe3875bea99"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaKhalaf-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaKhalaf",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "f3d209b9e22c7d3885df178c3cd0316f8544979db311e59e7bf2c4bbd8989c73"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaKhallad-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaKhallad",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "75cc9d8bb033862aa1a509467f86d4969020e9627783da8de11277b5ef821c40"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaQalun-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaQalun",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "fb0c0f7251db8dfd9c466358e8bc416532a1acbd93afa004e91d0f9274628098"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaQunbul-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaQunbul",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "bdbfcab748abcee6f401355f5fbdf95d72edd1c74f8f48f3f7ce2dbe1d204c74"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaRawh-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaRawh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "414f7e3e352a5e62c2ce3f5ca76bdddbc0f9485212d2bf59e7dcf69693ad279a"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaRuways-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaRuways",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "4a7f3fad57e8ade6d2f1293478fffca4f966a49990127a8baed43643663f62c7"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaShuba-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaShuba",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "3175bcfb5e01a9c2d3e91559929fea68cce98f4f2050c5403b7dad3d93cc577e"
+ },
+ {
+  "file": "HurraMIT-ManarRiwayaWarsh-Regular.ttf",
+  "family": "HurraMIT Manar RiwayaWarsh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "346f78a543d4fef874245d54639ab49dad82da91997ef36166b7f1f086817fba"
+ },
+ {
+  "file": "HurraMIT-ManarScreen-Bold.ttf",
+  "family": "HurraMIT Manar Screen",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "e0df57b5ab86c5b66c4f19f8615d104f3de99bfec6154f9ca924781fed319dd4"
+ },
+ {
+  "file": "HurraMIT-ManarScreen-Medium.ttf",
+  "family": "HurraMIT Manar Screen",
+  "style": "Medium",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "d4ca7e3f2f1ce2d6a118c6d418a8d9bffb8c87dbe10dcc3a10e4e9ff4f8530b8"
+ },
+ {
+  "file": "HurraMIT-ManarScreen-Regular.ttf",
+  "family": "HurraMIT Manar Screen",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "bbb41ae25034e4fad8cf10891ced1ac541ab97511e93cf412fb39047788029d8"
+ },
+ {
+  "file": "HurraMIT-ManarScreen-SemiBold.ttf",
+  "family": "HurraMIT Manar Screen",
+  "style": "SemiBold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "fc4bc72002ab715ba441ccdb4509060c449ab797de32db87f1cad93e41ad81e3"
+ },
+ {
+  "file": "HurraMIT-ManarSindh-Bold.ttf",
+  "family": "HurraMIT Manar Sindh",
+  "style": "Bold",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "387ec06db341304f177bcfaeae312329d73445510311c01f297ec14268827165"
+ },
+ {
+  "file": "HurraMIT-ManarSindh-Regular.ttf",
+  "family": "HurraMIT Manar Sindh",
+  "style": "Regular",
+  "source_category": "kfgqpc-alternatives",
+  "sha256": "0bb6218060faf488ddfee69224a854abbaceed22266522637fc5d0799c32d42d"
+ }
+]
